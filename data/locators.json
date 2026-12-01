@@ -1,0 +1,60 @@
+{
+  "locators": {
+    "function_common": {
+      "url_home": "https://automationexercise.com",
+      "xpath_login_link": "//a[contains(text(), 'Signup / Login')]",
+      "xpath_logout_link": "//a[contains(text(), 'Logout')]",
+      "xpath_cart_link": "//a[contains(text(), 'Cart')]"
+    },
+    "function_register": {
+      "input_signup_name": "//input[@data-qa='signup-name']",
+      "input_signup_email": "//input[@data-qa='signup-email']",
+      "button_signup": "//button[@data-qa='signup-button']",
+      "input_gender": "//input[@id='id_gender1']",
+      "input_password": "//input[@data-qa='password']",
+      "select_day": "//select[@data-qa='days']",
+      "select_month": "//select[@data-qa='months']",
+      "select_year": "//select[@data-qa='years']",
+      "input_first_name": "//input[@data-qa='first_name']",
+      "input_last_name": "//input[@data-qa='last_name']",
+      "input_company": "//input[@data-qa='company']",
+      "input_address": "//input[@data-qa='address']",
+      "input_address2": "//input[@data-qa='address2']",
+      "select_country": "//select[@data-qa='country']",
+      "input_state": "//input[@data-qa='state']",
+      "input_city": "//input[@data-qa='city']",
+      "input_zipcode": "//input[@data-qa='zipcode']",
+      "input_mobile_number": "//input[@data-qa='mobile_number']",
+      "button_create_account": "//button[@data-qa='create-account']",
+      "xpath_continue_button": "//a[contains(text(), 'Continue')]",
+      "xpath_delete_account": "//a[contains(text(), 'Delete Account')]"
+    },
+    "function_login": {
+      "input_login_email": "//input[@data-qa='login-email']",
+      "input_login_password": "//input[@data-qa='login-password']",
+      "button_login": "//button[@data-qa='login-button']"
+    },
+    "function_cart": {
+      "css_product_card_by_id": ".product-image-wrapper:has(a.add-to-cart[data-product-id='{product_id}'])",
+      "css_product_detail_link": "a[href='/product_details/{product_id}']",
+      "css_product_detail_name": ".product-information h2",
+      "css_product_detail_price": ".product-information > span > span",
+      "css_product_quantity": "#quantity",
+      "css_add_product_to_cart": "button.cart",
+      "css_cart_product_row": "#product-{product_id}",
+      "css_cart_delete_button": ".cart_delete .cart_quantity_delete"
+    },
+    "function_checkout": {
+      "xpath_checkout_link": "//a[contains(text(), 'Proceed To Checkout')]",
+      "xpath_place_order_link": "//a[contains(text(), 'Place Order')]",
+      "css_delivery_address": "#address_delivery",
+      "css_billing_address": "#address_invoice",
+      "input_name_on_card": "//input[@data-qa='name-on-card']",
+      "input_card_number": "//input[@data-qa='card-number']",
+      "input_cvc": "//input[@data-qa='cvc']",
+      "input_expiry_month": "//input[@data-qa='expiry-month']",
+      "input_expiry_year": "//input[@data-qa='expiry-year']",
+      "button_pay": "//button[@data-qa='pay-button']"
+    }
+  }
+}

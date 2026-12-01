@@ -1,0 +1,5 @@
+playwright
+pytest==9.0.2
+allure-pytest
+pytest-playwright
+python-dotenv
